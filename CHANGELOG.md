@@ -50,3 +50,22 @@
 - Respostas e progresso permanecem no armazenamento local do navegador, sem sincronização entre dispositivos.
 
 - Exercícios progressivos por módulo em três níveis (básico, intermediário e avançado), com campo de resposta e salvamento local no navegador.
+
+
+## 2026-12-22 — Painel do aluno, laboratórios e avaliação prática
+
+### Adicionado
+- Painel do aluno na biblioteca dos cursos originais, com progresso geral, cursos iniciados, etapas visitadas, média das avaliações e retomada do último curso.
+- Painel de progresso independente para as oito trilhas de pesquisa.
+- Leitura em voz alta nos cursos originais com controles de iniciar, pausar, parar e velocidade ajustável, usando a síntese de voz do navegador em português quando disponível.
+- Laboratórios de Python editáveis em cada etapa, com exemplos relacionados à disciplina, cópia e download de arquivo .py para execução no VS Code ou Colab.
+- Desafios aplicados por curso, com planejamento salvo localmente.
+- Declaração imprimível de conclusão liberada após visitar todas as etapas do curso; identificada como documento informativo, sem equivalência a certificação institucional.
+- Registro local dos resultados de avaliações e média exibida no painel.
+- Laboratórios de Python também nas trilhas de pesquisa independentes.
+
+### Limitações transparentes
+- Os exemplos de código são editáveis e exportáveis, mas não são executados no navegador; a execução deve ocorrer em ambiente Python apropriado.
+- Áudio depende da API e das vozes disponíveis no navegador/dispositivo.
+- Progresso, anotações, resultados e projetos são armazenados localmente no navegador e não sincronizam entre dispositivos.
+- A declaração imprimível não é certificado reconhecido por instituição de ensino.
