@@ -48,3 +48,5 @@
 ### Observações
 - A leitura utiliza a API de síntese de voz do próprio navegador e depende das vozes e permissões disponíveis no dispositivo; não envia o conteúdo para um serviço externo.
 - Respostas e progresso permanecem no armazenamento local do navegador, sem sincronização entre dispositivos.
+
+- Exercícios progressivos por módulo em três níveis (básico, intermediário e avançado), com campo de resposta e salvamento local no navegador.
