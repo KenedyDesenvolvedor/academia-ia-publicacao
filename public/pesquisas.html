@@ -171,7 +171,7 @@ function addLearningTools(){
  const readableText=()=>{
   const clone=lesson.cloneNode(true);
   clone.querySelectorAll("button,textarea,input,select,pre,code,.research-lab,.quiz-box,.exercise-box,.project-box").forEach(el=>el.remove());
-  return (selected.title+". Módulo "+(moduleIndex+1)+". "+clone.innerText).replace(/\\s+/g," ").trim();
+  return (selected.title+". Módulo "+(moduleIndex+1)+". "+clone.innerText).replace(/\s+/g," ").trim();
  };
  document.getElementById("speak").onclick=()=>{
   if(!window.KenySpeech||!KenySpeech.isSupported()){
