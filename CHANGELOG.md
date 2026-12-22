@@ -35,3 +35,16 @@
 
 ### Observação
 - Conteúdo didático sintetizado e redigido para a Academia IA; links externos são referências para estudo, não cópias integrais.
+
+
+## 2026-12-22 — Recursos de estudo e acessibilidade nas trilhas de pesquisa
+
+### Adicionado
+- Leitura em voz alta da aula atual com controles de ouvir, pausar e parar, além de ajuste de velocidade e seleção automática de voz em português quando disponível no navegador.
+- Teste rápido de conhecimento em cada módulo, com feedback explicativo e registro local da resposta.
+- Projeto integrador ao final de cada trilha, com entregáveis sugeridos e orientação para documentação e testes.
+- Controles de áudio e atividades adaptados ao layout responsivo da página.
+
+### Observações
+- A leitura utiliza a API de síntese de voz do próprio navegador e depende das vozes e permissões disponíveis no dispositivo; não envia o conteúdo para um serviço externo.
+- Respostas e progresso permanecem no armazenamento local do navegador, sem sincronização entre dispositivos.
