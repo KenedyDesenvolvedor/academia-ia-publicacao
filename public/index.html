@@ -541,14 +541,105 @@ function openCourse(k,i){
  $('lessonPause').onclick=()=>{if('speechSynthesis'in window&&speechSynthesis.speaking){speechSynthesis.pause();$('lessonSpeechStatus').textContent='Leitura pausada.'}};
  $('lessonStop').onclick=()=>{if('speechSynthesis'in window)speechSynthesis.cancel();$('lessonSpeechStatus').textContent='Leitura interrompida.'};
  const snippets={
- fundamentals:'# Fundamentos de IA — exemplo de busca em largura\nfrom collections import deque\n\ngrafo = {\n    "Inicio": ["A", "B"],\n    "A": ["C"],\n    "B": ["D"],\n    "C": [],\n    "D": []\n}\n\ndef busca_largura(inicio, objetivo):\n    fila = deque([[inicio]])\n    visitados = {inicio}\n    while fila:\n        caminho = fila.popleft()\n        atual = caminho[-1]\n        if atual == objetivo:\n            return caminho\n        for vizinho in grafo[atual]:\n            if vizinho not in visitados:\n                visitados.add(vizinho)\n                fila.append(caminho + [vizinho])\n    return None\n\nprint(busca_largura("Inicio", "D"))',
- machine:'# Aprendizado de máquina — divisão correta dos dados\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.metrics import classification_report\n\n# X: atributos; y: rótulos\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=42, stratify=y\n)\n\nmodelo = make_pipeline(StandardScaler(), LogisticRegression())\nmodelo.fit(X_train, y_train)\nprevisoes = modelo.predict(X_test)\nprint(classification_report(y_test, previsoes))',
- neural:'# Rede neural simples com PyTorch\nimport torch\nfrom torch import nn\n\nmodelo = nn.Sequential(\n    nn.Linear(4, 8),\n    nn.ReLU(),\n    nn.Linear(8, 2)\n)\n\nentrada = torch.randn(3, 4)\nsaida = modelo(entrada)\nprint("Formato da saída:", saida.shape)',
- deep:'# Deep Learning — ciclo de treinamento\nfor epoca in range(10):\n    modelo.train()\n    for entradas, rotulos in carregador_treino:\n        otimizador.zero_grad()\n        previsoes = modelo(entradas)\n        perda = funcao_perda(previsoes, rotulos)\n        perda.backward()\n        otimizador.step()\n    print(f"Época {epoca + 1}: perda={perda.item():.4f}")',
- vision:'# Visão computacional com OpenCV\nimport cv2\n\nimagem = cv2.imread("imagem.jpg")\nif imagem is None:\n    raise FileNotFoundError("Verifique o caminho da imagem")\n\ncinza = cv2.cvtColor(imagem, cv2.COLOR_BGR2GRAY)\nbordas = cv2.Canny(cinza, 100, 200)\ncv2.imwrite("bordas.png", bordas)\nprint("Imagem processada!")',
- nlp:'# PLN — limpeza e vetorização de texto\nfrom sklearn.feature_extraction.text import TfidfVectorizer\n\nfrases = [\n    "inteligência artificial aplicada à saúde",\n    "aprendizado de máquina com Python",\n    "redes neurais e visão computacional"\n]\nvetorizador = TfidfVectorizer()\nmatriz = vetorizador.fit_transform(frases)\nprint(vetorizador.get_feature_names_out())\nprint(matriz.shape)',
- genai:'# IA generativa — chamada de API no servidor\n# Instale o SDK oficial e configure a chave no ambiente.\n# Nunca coloque segredos no código enviado ao navegador.\nimport os\n\napi_key = os.environ.get("OPENAI_API_KEY")\nif not api_key:\n    raise RuntimeError("Configure OPENAI_API_KEY no ambiente")\n\n# Inicialize o cliente oficial no backend e valide\n# a resposta antes de apresentá-la ao usuário.',
- iot:'# IoT — publicação MQTT\nimport json\nimport paho.mqtt.client as mqtt\n\ncliente = mqtt.Client()\ncliente.connect("localhost", 1883, 60)\n\ntelemetria = {"sensor": "temperatura", "valor": 24.5, "unidade": "C"}\ncliente.publish("laboratorio/sensores", json.dumps(telemetria), qos=1)\ncliente.disconnect()'
+ fundamentals:`# Fundamentos de IA — busca em largura
+from collections import deque
+
+grafo = {"Inicio": ["A", "B"], "A": ["C"], "B": ["D"], "C": [], "D": []}
+
+def busca_largura(inicio, objetivo):
+    fila = deque([[inicio]])
+    visitados = {inicio}
+    while fila:
+        caminho = fila.popleft()
+        atual = caminho[-1]
+        if atual == objetivo:
+            return caminho
+        for vizinho in grafo[atual]:
+            if vizinho not in visitados:
+                visitados.add(vizinho)
+                fila.append(caminho + [vizinho])
+    return None
+
+print(busca_largura("Inicio", "D"))`,
+ machine:`# ML — pipeline sem vazamento de dados
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import classification_report
+
+# X: atributos; y: rótulos
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42, stratify=y
+)
+modelo = make_pipeline(StandardScaler(), LogisticRegression())
+modelo.fit(X_train, y_train)
+previsoes = modelo.predict(X_test)
+print(classification_report(y_test, previsoes))`,
+ neural:`# Rede neural simples com PyTorch
+import torch
+from torch import nn
+
+modelo = nn.Sequential(
+    nn.Linear(4, 8),
+    nn.ReLU(),
+    nn.Linear(8, 2)
+)
+entrada = torch.randn(3, 4)
+saida = modelo(entrada)
+print("Formato da saída:", saida.shape)`,
+ deep:`# Ciclo de treinamento com PyTorch
+for epoca in range(10):
+    modelo.train()
+    for entradas, rotulos in carregador_treino:
+        otimizador.zero_grad()
+        previsoes = modelo(entradas)
+        perda = funcao_perda(previsoes, rotulos)
+        perda.backward()
+        otimizador.step()
+    print(f"Época {epoca + 1}: perda={perda.item():.4f}")`,
+ vision:`# Processamento de imagem com OpenCV
+import cv2
+
+imagem = cv2.imread("imagem.jpg")
+if imagem is None:
+    raise FileNotFoundError("Verifique o caminho da imagem")
+cinza = cv2.cvtColor(imagem, cv2.COLOR_BGR2GRAY)
+bordas = cv2.Canny(cinza, 100, 200)
+cv2.imwrite("bordas.png", bordas)
+print("Imagem processada!")`,
+ nlp:`# PLN — vetorização TF-IDF
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+frases = [
+    "inteligência artificial aplicada à saúde",
+    "aprendizado de máquina com Python",
+    "redes neurais e visão computacional"
+]
+vetorizador = TfidfVectorizer()
+matriz = vetorizador.fit_transform(frases)
+print(vetorizador.get_feature_names_out())
+print(matriz.shape)`,
+ genai:`# Integração generativa no backend
+# Configure a chave como variável de ambiente.
+# Nunca exponha segredos no JavaScript do navegador.
+import os
+
+api_key = os.environ.get("OPENAI_API_KEY")
+if not api_key:
+    raise RuntimeError("Configure OPENAI_API_KEY no ambiente")
+
+# Inicialize o cliente oficial no backend.
+# Valide a resposta antes de apresentá-la ao usuário.`,
+ iot:`# IoT — publicação MQTT
+import json
+import paho.mqtt.client as mqtt
+
+cliente = mqtt.Client()
+cliente.connect("localhost", 1883, 60)
+telemetria = {"sensor": "temperatura", "valor": 24.5, "unidade": "C"}
+cliente.publish("laboratorio/sensores", json.dumps(telemetria), qos=1)
+cliente.disconnect()`
  };
  const projectBrief={
  fundamentals:'Projete um agente que resolva um problema delimitado. Entregue objetivo, estados, ações, regras, estratégia de busca, critérios de sucesso e análise de riscos.',
