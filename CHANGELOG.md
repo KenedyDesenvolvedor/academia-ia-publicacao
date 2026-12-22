@@ -69,3 +69,15 @@
 - Áudio depende da API e das vozes disponíveis no navegador/dispositivo.
 - Progresso, anotações, resultados e projetos são armazenados localmente no navegador e não sincronizam entre dispositivos.
 - A declaração imprimível não é certificado reconhecido por instituição de ensino.
+
+
+## 2026-12-22 — Expansão didática das trilhas de pesquisa
+
+### Adicionado
+- Aula expandida em cada um dos 32 módulos das oito trilhas independentes.
+- Exemplos contextualizados para aplicação prática em cada assunto.
+- Roteiros de estudo em etapas, erros comuns e vocabulário técnico essencial.
+- Separação visual entre fundamentos, aprofundamento, atividade, laboratório, avaliação e projeto.
+
+### Observação
+- Conteúdo autoral elaborado para fins didáticos; as referências externas continuam disponíveis para aprofundamento e verificação.
