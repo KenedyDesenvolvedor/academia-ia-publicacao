@@ -33,3 +33,14 @@ Depois de publicar em HTTPS, use a opção Instalar aplicativo do navegador (Chr
 - O conteúdo pedagógico dos oito cursos está embutido em `public/index.html`.
 - O progresso é salvo no navegador e não sincroniza entre dispositivos.
 - `server.mjs` é apenas para desenvolvimento local; a Vercel serve os arquivos estáticos de `public`.
+
+## Recursos de aprendizagem
+
+- Painel do aluno com progresso geral, retomada do último curso e média das avaliações.
+- Leitura em voz alta das aulas usando a síntese de voz do navegador, com controles de reprodução e velocidade.
+- Laboratórios de Python editáveis, copiáveis e exportáveis para arquivos `.py`; a execução ocorre no VS Code, Colab ou outro ambiente Python.
+- Projetos aplicados e planejamento salvo localmente.
+- Trilhas de pesquisa independentes com painel próprio, avaliações, exercícios, projetos e laboratórios.
+- Declaração local imprimível de conclusão, sem equivalência a certificado institucional.
+
+Os dados de progresso e respostas permanecem no armazenamento local do navegador e não sincronizam entre dispositivos.
