@@ -125,3 +125,16 @@
 - 8 trilhas.
 - 32 módulos aprofundados.
 - 32 estudos de caso e 32 entregáveis orientados por critérios.
+
+
+## 2026-12-22 — Expansão curricular e ampliação das referências
+
+### Adicionado
+- Cada uma das oito trilhas independentes passou de 4 para 6 módulos, totalizando 48 módulos.
+- Incluídos 16 módulos adicionais sobre agentes e governança, ensembles e MLOps, edge computing e ciclo de vida IoT, regularização e desenho experimental, Transformers e eficiência, detecção e avaliação visual, busca semântica e avaliação de PLN, RAG e segurança de aplicações generativas.
+- Cada novo módulo recebeu explicação aprofundada, roteiro de estudo, erros comuns, vocabulário, estudo de caso, entrega com critérios e questão de verificação.
+- Ampliadas as referências com materiais oficiais e acadêmicos de NIST, Google, Hugging Face, PyTorch, Stanford, OpenAI Cookbook, OWASP, spaCy, NLTK, COCO, Ultralytics, Eclipse e outras documentações.
+- A duração estimada de cada trilha foi atualizada para refletir o novo conteúdo.
+
+### Observação
+- As fontes são materiais externos para aprofundamento; o conteúdo didático da Academia IA é uma síntese autoral. Links, idioma e disponibilidade podem mudar.
