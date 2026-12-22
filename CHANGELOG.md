@@ -110,3 +110,18 @@
 
 ### Limitação
 - A implementação segue utilizando as vozes disponibilizadas pelo navegador e pelo sistema operacional. Não é uma voz neural externa e sua naturalidade depende da voz pt-BR instalada.
+
+
+## 2026-12-22 — Aprofundamento pedagógico das trilhas
+
+### Melhorias
+- As 8 trilhas e seus 32 módulos agora apresentam objetivos de aprendizagem derivados dos tópicos de cada aula.
+- Incluídos 32 estudos de caso específicos, conectando os conceitos a problemas de aplicação em IA, machine learning, IoT, redes neurais, deep learning, visão computacional, PLN e IA generativa.
+- Cada estudo de caso apresenta uma entrega concreta e critérios de qualidade para orientar a prática e permitir autoavaliação.
+- Mantidos os exemplos explicativos, roteiros de estudo, erros comuns, vocabulário essencial, atividades e fontes já existentes.
+- O conteúdo adicional foi integrado ao mesmo leitor, sem alterar a estrutura de progresso dos módulos.
+
+### Escopo
+- 8 trilhas.
+- 32 módulos aprofundados.
+- 32 estudos de caso e 32 entregáveis orientados por critérios.
