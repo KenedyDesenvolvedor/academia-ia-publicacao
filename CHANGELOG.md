@@ -81,3 +81,18 @@
 
 ### Observação
 - Conteúdo autoral elaborado para fins didáticos; as referências externas continuam disponíveis para aprofundamento e verificação.
+
+
+## 2026-12-22 — Aprimoramento da narração por voz
+
+### Melhorias
+- Seleção manual entre as vozes em português disponíveis no dispositivo.
+- Preferência automática por voz pt-BR quando disponível.
+- Divisão do texto em trechos menores para reduzir interrupções em aulas longas.
+- Exibição do trecho atual durante a leitura.
+- Botão Pausar alterna entre pausar e retomar.
+- Tratamento de ausência e falha de vozes, com orientação para instalar voz em português no sistema.
+- Controles atualizados nas trilhas de pesquisa e nos cursos originais.
+
+### Limitação técnica
+- A narração continua usando a síntese de voz do navegador/sistema; a qualidade e naturalidade dependem das vozes instaladas no dispositivo. Não foi contratado nem integrado um serviço externo de voz neural.
