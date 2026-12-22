@@ -138,3 +138,21 @@
 
 ### Observação
 - As fontes são materiais externos para aprofundamento; o conteúdo didático da Academia IA é uma síntese autoral. Links, idioma e disponibilidade podem mudar.
+
+
+## 2026-12-22 — Revisão editorial conforme fontes oficiais
+
+### Conteúdo atualizado
+- Revisadas as oito trilhas e os 48 módulos com notas didáticas específicas associadas às fontes técnicas e acadêmicas consultadas.
+- IA: currículo Microsoft atualizado, distinção entre IA simbólica, redes, PLN, visão, agentes e ética; gestão de riscos NIST com indicação explícita de minuta quando aplicável.
+- Machine Learning: alinhamento ao Google ML Crash Course atualizado, incluindo métricas, embeddings, LLMs, sistemas em produção e fairness; práticas com scikit-learn.
+- IoT: atualização para MQTT 5.0 e ESP-IDF 6.1, incluindo a mudança do componente ESP-MQTT para dependência separada a partir do ESP-IDF 6.0, além de TLS e operação offline.
+- Redes neurais: atualização das ressalvas de reprodutibilidade do PyTorch e das práticas de inicialização, regularização e desenho experimental.
+- Deep Learning: alinhamento ao curso e documentação atual da Hugging Face, incluindo tokenização, fine-tuning e avaliação de modelos pré-treinados.
+- Visão computacional: referências atuais do Ultralytics/YOLO26, detecção, segmentação, tracking e métricas; inclusão de avaliação no hardware de destino.
+- PLN: alinhamento às pipelines e modelos versionados do spaCy e ao curso atual da Hugging Face.
+- IA generativa: substituição da referência OWASP antiga pela edição GenAI LLM Top 10 2026; inclusão do perfil NIST para IA generativa e distinção entre framework publicado e minuta.
+- Cada aula agora exibe um complemento editorial com o que as fontes atuais acrescentam, além das referências da trilha.
+
+### Critério de atualização
+- O conteúdo da Academia IA é uma síntese autoral, não uma reprodução das fontes. Links oficiais são a referência para detalhes técnicos, versões, licenças e mudanças posteriores.
