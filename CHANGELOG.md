@@ -156,3 +156,17 @@
 
 ### Critério de atualização
 - O conteúdo da Academia IA é uma síntese autoral, não uma reprodução das fontes. Links oficiais são a referência para detalhes técnicos, versões, licenças e mudanças posteriores.
+
+
+## 2026-12-22 — Expansão das trilhas para 80 módulos
+
+### Adicionado
+- Ampliação das oito trilhas independentes de 48 para 80 módulos: 10 módulos por trilha.
+- Inclusão de 32 novas aulas, com explicações, roteiro de estudo, erros comuns, vocabulário, estudos de caso, entregáveis e critérios de qualidade.
+- Novos testes rápidos por aula, com feedback explicativo e registro local das respostas.
+- Referências técnicas adicionais sobre desenho de produtos de IA, integração por APIs, engenharia de atributos temporais, experimentação de ML, conectividade IoT, gêmeos digitais, regularização, redes recorrentes, PEFT/LoRA, inferência eficiente, tracking, IA na borda, busca semântica, avaliação de PLN, MCP e segurança de aplicações generativas.
+- Atualização das durações estimadas das trilhas.
+
+### Validação
+- 1 blocos JavaScript embutidos validados sintaticamente.
+- Navegação e recursos existentes preservados no código; validação manual de todas as aulas no navegador ainda necessária.
