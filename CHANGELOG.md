@@ -96,3 +96,17 @@
 
 ### Limitação técnica
 - A narração continua usando a síntese de voz do navegador/sistema; a qualidade e naturalidade dependem das vozes instaladas no dispositivo. Não foi contratado nem integrado um serviço externo de voz neural.
+
+
+## 2026-12-22 — Padronização da narração com o módulo do LingoPulse
+
+### Melhorias
+- Criado o módulo compartilhado `public/js/speech.js`, seguindo a arquitetura do LingoPulse: função `speak(text, language)`, Web Speech API, cancelamento da fala anterior, idioma explícito, velocidade padrão 0,85 e tom 1.
+- Cursos originais e trilhas de pesquisa agora usam o mesmo mecanismo de narração.
+- Leitura segmentada por frases em blocos maiores para reduzir cortes e pausas excessivas entre pequenos trechos.
+- Voz pt-BR priorizada, com seleção manual entre vozes em português disponíveis.
+- Controles unificados para pausar, retomar e interromper.
+- Remoção de editores, blocos de código e controles interativos do texto enviado à narração, evitando que a aula leia código e botões em sequência.
+
+### Limitação
+- A implementação segue utilizando as vozes disponibilizadas pelo navegador e pelo sistema operacional. Não é uma voz neural externa e sua naturalidade depende da voz pt-BR instalada.
